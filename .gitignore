@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env
+
+# Database files
+*.db
+*.sqlite3
+
+# Generated CSV logs
+*_logs.csv
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
